@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Chain API - Workflow User Crud</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>d2dc3f7e-88ba-43a1-ae0a-b0f6c4818836</testCaseGuid>
+</TestCaseEntity>

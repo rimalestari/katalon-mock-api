@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Verify CRUD user is working properly</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>998b17c8-7d5a-49ad-80b0-fc3c800e67e3</testCaseGuid>
+</TestCaseEntity>
